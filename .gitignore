@@ -1,2 +1,6 @@
-\.DS_Store
+.DS_Store
 Makefile
+node_modules/
+.vitepress/cache/
+.vitepress/dist/
+*.timestamp-*.mjs
